@@ -1,0 +1,5 @@
+# Link Hugging Face Finetuned
+https://huggingface.co/MeakhelG/Qwen-Legal-SFT-Dicoding-Final
+
+# Link Hugging Face Finetuned + GRPO
+https://huggingface.co/MeakhelG/Qwen-Legal-SFT-GRPO-Dicoding-Final
